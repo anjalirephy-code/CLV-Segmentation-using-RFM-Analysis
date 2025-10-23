@@ -1,4 +1,4 @@
-# CLV Segmentation using RFM Analysis
+# Customer Segmentation and CLV Analysis using RFM
 This project analyzes e-commerce transaction data to calculate Recency, Frequency, and Monetary (RFM) scores for customers, segment them into meaningful categories, and determine their Customer Lifetime Value (CLV) to identify high-value customers for targeted marketing strategies.
 The dataset, which includes Invoice Numbers, Customer IDs, Unit Prices, and Quantities, was collected from Kaggle. Data cleaning and preprocessing were performed using Python’s Pandas library, and total purchase amounts were calculated. Further analysis involved RFM segmentation, while visualizations were created using Matplotlib and Seaborn. Customers were categorized into groups such as Champions, Potential Loyalists, Loyal Customers, At-Risk, and Others. The CLV analysis provided additional insights to identify high-value customers, supporting informed strategic decisions and marketing efforts.
 Data - https://www.kaggle.com/datasets/carrie1/ecommerce-data
